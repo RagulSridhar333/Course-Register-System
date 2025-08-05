@@ -1,0 +1,296 @@
+/* Base styles */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('https://images.unsplash.com/photo-1601597111021-3a46e9b2227f?auto=format&fit=crop&w=1470&q=80') no-repeat center center fixed;
+  background-size: cover;
+  color: #020202;
+  position: relative;
+  overflow-x: hidden;
+}
+
+
+/* Header */
+.Tittle {
+  background: linear-gradient(90deg, #1D4ED8, #8B5CF6);
+  padding: 25px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  position: relative; /* ✅ changed from fixed */
+  width: 100%;
+  z-index: 100;
+  position: sticky;
+  top: 0;
+}
+
+
+.Tittle h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+/* Container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  padding: 40px 20px;
+  z-index: 1;
+  position: relative;
+  background-image: url(assets/Banner.jpg);
+  background-position: center;
+  background-size:cover;
+  background-repeat: no-repeat;
+  color: #F9FAFB;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Glassmorphic box */
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  background-color: rgba(255, 255, 255, 0.08); /* More transparent */
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(12px); /* Glass effect */
+  z-index: 1;
+}
+
+/* Links */
+.body a {
+  text-decoration: none;
+  padding: 15px 35px;
+  background: linear-gradient(to right, #FB923C, #F59E0B);
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-align: center;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+.body a:hover {
+  background: linear-gradient(to right, #F97316, #F43F5E);
+  transform: scale(1.05);
+}
+
+/* Footer */
+.Foot {
+  background: linear-gradient(90deg, #1D4ED8, #8B5CF6);
+  color: #F9FAFB;
+  text-align: center;
+  padding: 20px 0;
+  bottom: 0;
+  width: 100%;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+.Foot h1 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+
+form {
+  background: rgba(248, 247, 247, 0.08); /* semi-transparent */
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  max-width: 450px;
+  margin: 50px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #000000cc; /* soft white */
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid;
+  color: #fff;
+  border: 1px solid  #ff7f50;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.3s, background 0.3s;
+  color: #000;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #ff7f50;
+}
+
+/* Submit Button - Orange Gradient */
+button[type="submit"] {
+  padding: 14px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #ff7f50, #ff416c); /* vibrant orange-pink */
+  border: none;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background: linear-gradient(135deg, #ff416c, #ff7f50); /* reversed on hover */
+  transform: scale(1.02);
+}
+
+
+
+
+
+/* Back link reused */
+.back {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.back a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #3B82F6;
+  padding: 12px 24px;
+  border: 2px solid #3B82F6;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);
+}
+
+.back a:hover {
+  background-color: #3B82F6;
+  color: white;
+}
+
+
+.available-container {
+  margin: 40px auto;
+  max-width: 1000px;
+  padding: 30px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  overflow-x: auto;
+}
+
+/* Table Style */
+.course-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  color: #F9FAFB;
+  min-width: 600px;
+}
+
+.course-table thead {
+  background: linear-gradient(to right, #1D4ED8, #8B5CF6);
+}
+
+.course-table th {
+  padding: 16px 20px;
+  text-align: left;
+  color: white;
+  font-weight: 600;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2); /* header bottom border */
+}
+
+.course-table td {
+  padding: 16px 20px;
+  text-align: left;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1); /* only bottom border for td */
+  color: #020202;
+}
+
+
+/* Table headers */
+.course-table th {
+  color: white;
+  font-weight: 600;
+}
+
+/* Alternate rows */
+.course-table tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.course-table tbody tr:nth-child(odd) {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+/* Hover effect */
+.course-table tbody tr:hover {
+  background-color: rgba(59, 130, 246, 0.2); /* Soft blue hover */
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .available-container {
+    padding: 20px;
+  }
+
+  .course-table th,
+  .course-table td {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+}
+
+
+
+
+.page-title {
+  text-align: center;
+  font-size: 2.4rem;
+  font-weight: 600;
+  color: #3d7dbc;
+  padding: 16px 32px;
+  margin: 30px auto;
+  width: fit-content;
+  letter-spacing: 1px;
+}
+
+
+.loader {
+  width: 60px;
+  height: 60px;
+  border: 6px solid rgba(255, 255, 255, 0.2);  /* light outer ring */
+  border-top: 6px solid #ff7f50;              /* orange top for spinner */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 100px auto;  /* centers it horizontally */
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

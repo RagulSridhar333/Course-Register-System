@@ -1,0 +1,37 @@
+package com.example.Course.Registration.System.controler;
+
+import com.example.Course.Registration.System.model.Course;
+import com.example.Course.Registration.System.model.CourseRegistry;
+import com.example.Course.Registration.System.service.CourseService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+
+@CrossOrigin(origins = "http://localhost:5173")
+@RestController
+public class CourseController {
+
+    @Autowired
+    CourseService courseService;
+
+    @GetMapping("courses")
+    public List<Course> availableCourse(){
+        return courseService.availableCourses();
+    }
+
+    @GetMapping("courses/enrolled")
+    public List<CourseRegistry> enrolledStudents(){
+        return  courseService.enrolledStudents();
+    }
+
+    @PostMapping("courses/register")
+    public String enrollStudenst(@RequestParam("name") String name,
+                                 @RequestParam("emailId") String emailId,
+                                 @RequestParam("courseName") String courseName)
+    {
+        courseService.enrollCourse(name,emailId,courseName);
+        return "Sucessfully Enrolled";
+    }
+}
